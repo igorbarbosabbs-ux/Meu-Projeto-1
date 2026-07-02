@@ -1,0 +1,14 @@
+C:\Users\Betania\Documents\Modificacao\DadosAluno\obj\Debug\net8.0\DadosAluno.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Betania\Documents\Modificacao\DadosAluno\obj\Debug\net8.0\DadosAluno.AssemblyInfoInputs.cache
+C:\Users\Betania\Documents\Modificacao\DadosAluno\obj\Debug\net8.0\DadosAluno.AssemblyInfo.cs
+C:\Users\Betania\Documents\Modificacao\DadosAluno\obj\Debug\net8.0\DadosAluno.csproj.CoreCompileInputs.cache
+C:\Users\Betania\Documents\Modificacao\DadosAluno\bin\Debug\net8.0\DadosAluno.exe
+C:\Users\Betania\Documents\Modificacao\DadosAluno\bin\Debug\net8.0\DadosAluno.deps.json
+C:\Users\Betania\Documents\Modificacao\DadosAluno\bin\Debug\net8.0\DadosAluno.runtimeconfig.json
+C:\Users\Betania\Documents\Modificacao\DadosAluno\bin\Debug\net8.0\DadosAluno.dll
+C:\Users\Betania\Documents\Modificacao\DadosAluno\bin\Debug\net8.0\DadosAluno.pdb
+C:\Users\Betania\Documents\Modificacao\DadosAluno\obj\Debug\net8.0\DadosAluno.dll
+C:\Users\Betania\Documents\Modificacao\DadosAluno\obj\Debug\net8.0\refint\DadosAluno.dll
+C:\Users\Betania\Documents\Modificacao\DadosAluno\obj\Debug\net8.0\DadosAluno.pdb
+C:\Users\Betania\Documents\Modificacao\DadosAluno\obj\Debug\net8.0\DadosAluno.genruntimeconfig.cache
+C:\Users\Betania\Documents\Modificacao\DadosAluno\obj\Debug\net8.0\ref\DadosAluno.dll
